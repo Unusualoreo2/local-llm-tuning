@@ -1,0 +1,14 @@
+# local session token for the Open WebUI API (never commit)
+owui_token.txt
+# server logs and caches
+*.log
+*.log.out
+__pycache__/
+*.pyc
+# model weights and binaries live outside this repo
+*.gguf
+*.zip
+*.exe
+*.dll
+# Office lock files
+~$*

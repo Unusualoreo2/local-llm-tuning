@@ -1,0 +1,32 @@
+﻿=== sweep start 22:15:04
+qwen3:30b rocm         ctx=8192   batch=0    thr=0  | prefill     284 tok/s (3372 tok) | gen   16.5 tok/s | VRAM 14.77 GiB of 14.95
+qwen3:30b rocm         ctx=32768  batch=0    thr=0  | prefill     538 tok/s (3373 tok) | gen   16.4 tok/s | VRAM 14.71 GiB of 14.92
+   log: common_params_fit_impl:   - ROCm0 (AMD Radeon RX 9060 XT): 49 layers (18 overflowing),  15058 MiB used,   1087 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 3072.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (f16): 1536.00 MiB, V (f16): 1536.00 MiB
+   log: cmn          init: llama threadpool init, n_threads = 10
+qwen3:30b rocm-fa-q8   ctx=8192   batch=0    thr=0  | prefill     305 tok/s (3374 tok) | gen   25.3 tok/s | VRAM 14.76 GiB of 14.95
+qwen3:30b rocm-fa-q8   ctx=32768  batch=0    thr=0  | prefill     760 tok/s (3374 tok) | gen   26.7 tok/s | VRAM 14.64 GiB of 14.85
+   log: common_params_fit_impl:   - ROCm0 (AMD Radeon RX 9060 XT): 49 layers (14 overflowing),  14992 MiB used,   1153 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+   log: cmn          init: llama threadpool init, n_threads = 10
+qwen3:30b rocm-fa-q8-m512 ctx=32768  batch=0    thr=0  | prefill     300 tok/s (3374 tok) | gen   27.2 tok/s | VRAM 15.19 GiB of 15.40
+   log: common_params_fit_impl:   - ROCm0 (AMD Radeon RX 9060 XT): 49 layers (12 overflowing),  15556 MiB used,    589 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+   log: cmn          init: llama threadpool init, n_threads = 10
+qwen3:30b vk-fa-q8     ctx=8192   batch=0    thr=0  | prefill     237 tok/s (3374 tok) | gen   32.8 tok/s | VRAM 13.97 GiB of 14.16
+qwen3:30b vk-fa-q8     ctx=32768  batch=0    thr=0  | prefill     670 tok/s (3372 tok) | gen   36.5 tok/s | VRAM 13.98 GiB of 14.20
+   log: common_params_fit_impl:   - Vulkan0 (AMD Radeon RX 9060 XT): 49 layers (16 overflowing),  14320 MiB used,   1099 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+   log: cmn          init: llama threadpool init, n_threads = 10
+qwen3:30b rocm-fa-q8-thr ctx=32768  batch=0    thr=8  | prefill     766 tok/s (3374 tok) | gen   24.1 tok/s | VRAM 14.64 GiB of 14.85
+qwen3:30b rocm-fa-q8-thr ctx=32768  batch=0    thr=12 | prefill     769 tok/s (3374 tok) | gen   24.5 tok/s | VRAM 14.64 GiB of 14.85
+qwen3:30b rocm-fa-q8-thr ctx=32768  batch=0    thr=16 | prefill     784 tok/s (3374 tok) | gen   24.8 tok/s | VRAM 14.64 GiB of 14.85
+   log: common_params_fit_impl:   - ROCm0 (AMD Radeon RX 9060 XT): 49 layers (14 overflowing),  14992 MiB used,   1153 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+   log: cmn          init: llama threadpool init, n_threads = 16
+=== sweep done 22:31:02

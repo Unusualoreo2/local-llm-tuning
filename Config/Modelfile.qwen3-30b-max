@@ -1,0 +1,19 @@
+# qwen3-30b-max: Qwen3-30B-A3B-Thinking-2507, Unsloth UD-Q3_K_XL (12.9 GiB), tuned for RX 9060 XT 16 GB + i7-12700KF.
+# Needs Ollama user env: OLLAMA_VULKAN=1 + OLLAMA_LLM_LIBRARY=vulkan (Vulkan beats ROCm on RDNA4),
+#   OLLAMA_FLASH_ATTENTION=1, OLLAMA_KV_CACHE_TYPE=q8_0 (halves KV so the whole model stays in VRAM).
+# Benchmarked 2026-11-24: 62.9 tok/s generation, ~1.7k tok/s prefill at 32k context.
+FROM hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:UD-Q3_K_XL
+
+# 32k context: the sweet spot. 64k still fits but costs ~20% generation speed.
+PARAMETER num_ctx 32768
+# Defaults measured best: threads only matter when layers spill to RAM, and this model doesn't spill.
+PARAMETER num_batch 512
+
+# Qwen's recommended sampling for Thinking-2507
+PARAMETER temperature 0.6
+PARAMETER top_p 0.95
+PARAMETER top_k 20
+PARAMETER min_p 0
+PARAMETER presence_penalty 1
+PARAMETER stop <|im_start|>
+PARAMETER stop <|im_end|>

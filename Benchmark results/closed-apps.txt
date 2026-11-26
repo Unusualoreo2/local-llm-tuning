@@ -1,0 +1,3 @@
+﻿iCUE	C:\Program Files\Corsair\Corsair iCUE5 Software\iCUE.exe
+PhoneExperienceHost	C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26101.118.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe
+Discord	C:\Users\Owner\AppData\Local\Discord\app-1.0.9269\Discord.exe

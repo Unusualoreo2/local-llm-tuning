@@ -1,0 +1,16 @@
+﻿=== quant sweep start 22:31:04
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:UD-Q3_K_XL UD-Q3_K_XL rocm-fa-q8 ctx=32768  batch=0    thr=0  | prefill   2,091 tok/s (3371 tok) | gen   38.2 tok/s | VRAM 14.46 GiB of 14.46
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:UD-Q3_K_XL UD-Q3_K_XL rocm-fa-q8 ctx=65536  batch=0    thr=0  | prefill     379 tok/s (3372 tok) | gen   46.5 tok/s | VRAM 14.72 GiB of 14.88
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:IQ4_XS IQ4_XS rocm-fa-q8 ctx=32768  batch=0    thr=0  | prefill   1,205 tok/s (3372 tok) | gen   28.1 tok/s | VRAM 14.70 GiB of 14.85
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:IQ4_XS IQ4_XS rocm-fa-q8 ctx=32768  batch=0    thr=12 | prefill   1,218 tok/s (3372 tok) | gen   30.0 tok/s | VRAM 14.70 GiB of 14.85
+   log: common_params_fit_impl:   - ROCm0 (AMD Radeon RX 9060 XT): 49 layers ( 9 overflowing),  15056 MiB used,   1089 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:UD-Q3_K_XL UD-Q3_K_XL vk-fa-q8 ctx=32768  batch=0    thr=0  | prefill   1,731 tok/s (3371 tok) | gen   62.9 tok/s | VRAM 13.97 GiB of 14.10
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:UD-Q3_K_XL UD-Q3_K_XL vk-fa-q8 ctx=65536  batch=0    thr=0  | prefill   1,061 tok/s (3371 tok) | gen   49.4 tok/s | VRAM 14.00 GiB of 14.16
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:IQ4_XS IQ4_XS vk-fa-q8 ctx=32768  batch=0    thr=0  | prefill     900 tok/s (3371 tok) | gen   42.0 tok/s | VRAM 13.99 GiB of 14.14
+hf.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF:IQ4_XS IQ4_XS vk-fa-q8 ctx=32768  batch=0    thr=12 | prefill     924 tok/s (3371 tok) | gen   43.8 tok/s | VRAM 13.99 GiB of 14.14
+   log: common_params_fit_impl:   - Vulkan0 (AMD Radeon RX 9060 XT): 49 layers (11 overflowing),  14329 MiB used,   1089 MiB free
+   log: load_tensors: offloaded 49/49 layers to GPU
+   log: llama_kv_cache: size = 1632.00 MiB ( 32768 cells,  48 layers,  1/1 seqs), K (q8_0):  816.00 MiB, V (q8_0):  816.00 MiB
+=== quant sweep done 22:38:34
